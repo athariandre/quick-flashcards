@@ -1,0 +1,14 @@
+{
+    "files": [
+        "flashcards-flask.json",
+        "flashcards-flask-mysql.json",
+        "flashcards-html.json",
+        "flashcards-json.json",
+        "flashcards-mysql.json",
+        "flashcards-normalization.json",
+        "flashcards-sqlalchemy.json",
+        "flashcards-xml.json",
+        "flashcards-general.json"
+    ]
+}
+

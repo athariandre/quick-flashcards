@@ -1,0 +1,63 @@
+[
+    {
+        "front": "What does HTML stand for?",
+        "back": "HyperText Markup Language"
+    },
+    {
+        "front": "What is the difference between a tag and an element?",
+        "back": "A tag is the keyword in angle brackets (<p>). An element is the complete package: opening tag, content, and closing tag"
+    },
+    {
+        "front": "What are attributes in HTML?",
+        "back": "Additional information about an element, included in the opening tag as name='value' pairs (e.g., href='url')"
+    },
+    {
+        "front": "What goes inside the <head> section?",
+        "back": "Meta-information about the page that is NOT visible: <meta> tags for charset/viewport, <title>, links to CSS, etc."
+    },
+    {
+        "front": "What goes inside the <body> section?",
+        "back": "All visible content: headings, paragraphs, images, links, tables, etc."
+    },
+    {
+        "front": "What is the purpose of <!DOCTYPE html>?",
+        "back": "Declares that the document is written in modern HTML5, must be the very first line"
+    },
+    {
+        "front": "What is the purpose of the alt attribute in <img>?",
+        "back": "Provides alternative text for screen readers and displays if image fails to load; essential for accessibility"
+    },
+    {
+        "front": "What is semantic HTML?",
+        "back": "Using tags that describe the meaning of content (like <header>, <nav>, <main>, <article>) instead of generic <div> tags"
+    },
+    {
+        "front": "Why is semantic HTML important?",
+        "back": "Improves accessibility (screen readers), SEO (search engines understand content better), and code maintainability"
+    },
+    {
+        "front": "What are the semantic layout tags?",
+        "back": "<header> (intro content), <nav> (navigation), <main> (unique content), <article> (self-contained content), <section> (thematic grouping), <aside> (sidebar), <footer> (footer info)"
+    },
+    {
+        "front": "What's the difference between <ul> and <ol>?",
+        "back": "<ul> creates an unordered (bulleted) list, <ol> creates an ordered (numbered) list"
+    },
+    {
+        "front": "What is the <meta charset='UTF-8'> tag for?",
+        "back": "Specifies character encoding; UTF-8 supports almost all characters and symbols"
+    },
+    {
+        "front": "What is the viewport meta tag used for?",
+        "back": "<meta name='viewport' content='width=device-width, initial-scale=1.0'> ensures the page is responsive on all devices"
+    },
+    {
+        "front": "What are self-closing tags? Give an example.",
+        "back": "Tags that don't wrap content and don't need a closing tag. Example: <img src='...'> or <br>"
+    },
+    {
+        "front": "What is the hierarchy of heading tags?",
+        "back": "<h1> (most important) to <h6> (least important); used to structure text content"
+    }
+]
+

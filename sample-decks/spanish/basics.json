@@ -1,0 +1,27 @@
+[
+    {
+        "front": "Hello",
+        "back": "Hola"
+    },
+    {
+        "front": "Goodbye",
+        "back": "Adiós"
+    },
+    {
+        "front": "Thank you",
+        "back": "Gracias"
+    },
+    {
+        "front": "Please",
+        "back": "Por favor"
+    },
+    {
+        "front": "Yes",
+        "back": "Sí"
+    },
+    {
+        "front": "No",
+        "back": "No"
+    }
+]
+

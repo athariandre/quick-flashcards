@@ -1,0 +1,62 @@
+[
+    {
+        "front": "What is a web service?",
+        "back": "An application that runs on a web server and exposes functionalities to other applications over the network, typically returning raw data (like JSON) instead of HTML pages"
+    },
+    {
+        "front": "What does REST stand for and what is it?",
+        "back": "Representational State Transfer - an architectural style for designing APIs with principles like statelessness, resource-based URIs, and standard HTTP methods"
+    },
+    {
+        "front": "What are the 4 core principles of REST?",
+        "back": "1) Resources (identified by URIs using nouns), 2) HTTP Methods for operations (GET/POST/PUT/DELETE), 3) Representations (usually JSON), 4) Statelessness (each request contains all needed information)"
+    },
+    {
+        "front": "What HTTP method and status code should be used to create a new resource?",
+        "back": "POST method, returns 201 Created status code"
+    },
+    {
+        "front": "What HTTP method and status code should be used to delete a resource?",
+        "back": "DELETE method, returns 204 No Content status code"
+    },
+    {
+        "front": "What is the difference between PUT and PATCH methods?",
+        "back": "PUT replaces/updates an existing resource completely, while PATCH partially updates an existing resource"
+    },
+    {
+        "front": "What does @app.route('/api/v1/tasks', methods=['GET']) do in Flask?",
+        "back": "It's a decorator that tells Flask to trigger the associated function when a GET request is made to the /api/v1/tasks URL path"
+    },
+    {
+        "front": "What does jsonify() do in Flask?",
+        "back": "Converts Python dictionaries/data structures into JSON format for the HTTP response"
+    },
+    {
+        "front": "What is request.json in Flask?",
+        "back": "Contains the parsed JSON data from the body of an incoming HTTP request"
+    },
+    {
+        "front": "Why should you include API versioning (like /api/v1/)?",
+        "back": "To allow making breaking changes in the future (like /api/v2/) without breaking existing client applications"
+    },
+    {
+        "front": "What does app.run(debug=True) do?",
+        "back": "Runs the Flask development server with the debugger enabled, which auto-reloads on code changes and provides detailed error messages"
+    },
+    {
+        "front": "What are the common 2xx HTTP status codes?",
+        "back": "200 OK (successful GET/PUT), 201 Created (successful POST), 204 No Content (successful DELETE)"
+    },
+    {
+        "front": "What are the common 4xx HTTP status codes?",
+        "back": "400 Bad Request (malformed request), 404 Not Found (resource doesn't exist)"
+    },
+    {
+        "front": "Why should resources use nouns in REST URLs, not verbs?",
+        "back": "Because the HTTP method (GET/POST/PUT/DELETE) already describes the action/verb; the URL should identify the resource"
+    },
+    {
+        "front": "What does statelessness mean in REST APIs?",
+        "back": "The server does not store any client session or state between requests; each request must contain all information needed to fulfill it"
+    }
+]

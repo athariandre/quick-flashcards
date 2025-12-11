@@ -1,0 +1,158 @@
+{
+    "title": "Database Systems & Project Overview",
+    "cards": [
+      {
+        "question": "What problem do B+ trees solve in databases?",
+        "answer": "They minimize disk I/O by storing data in wide, shallow trees, keeping all values in leaves for fast range queries."
+      },
+      {
+        "question": "Why are B+ trees better than binary search trees for indexing?",
+        "answer": "Because database pages are stored on disk, B+ trees maximize fan-out and reduce height, leading to fewer disk reads."
+      },
+      {
+        "question": "Why do database indexes store data in sorted order?",
+        "answer": "To allow efficient range queries, ordered scans, and prefix matching."
+      },
+      {
+        "question": "What is the purpose of normalization?",
+        "answer": "To eliminate redundancy and prevent update, insert, and delete anomalies."
+      },
+      {
+        "question": "What are the three main anomalies normalization prevents?",
+        "answer": "Update anomaly, Insert anomaly, Delete anomaly."
+      },
+      {
+        "question": "What is the rule of Third Normal Form (3NF)?",
+        "answer": "Every non-key attribute must depend only on the primary key and not on other non-key attributes."
+      },
+      {
+        "question": "When is denormalization useful?",
+        "answer": "When performance is more important than strict consistency, typically for read-heavy systems."
+      },
+      {
+        "question": "What is an ER diagram?",
+        "answer": "A visual model of entities and their relationships, including attributes, primary keys, and cardinalities."
+      },
+      {
+        "question": "How do you represent a many-to-many relationship in a relational schema?",
+        "answer": "By creating a join table with two foreign keys referencing the participating tables."
+      },
+      {
+        "question": "What is the order of SQL query operations?",
+        "answer": "FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY."
+      },
+      {
+        "question": "What is the purpose of a LEFT JOIN?",
+        "answer": "It returns all rows from the left table even if there is no match on the right side."
+      },
+      {
+        "question": "Why does COUNT(*) differ from COUNT(column)?",
+        "answer": "COUNT(*) counts all rows; COUNT(column) counts only non-null entries in that column."
+      },
+      {
+        "question": "What is the CAP theorem?",
+        "answer": "It states that a distributed system can only guarantee two of the following: Consistency, Availability, Partition Tolerance."
+      },
+      {
+        "question": "Why do social media systems prioritize AP?",
+        "answer": "Because availability during network failures is more important than strict consistency."
+      },
+      {
+        "question": "Why must financial systems prioritize CP?",
+        "answer": "Because consistency (correct balances) is more important than availability."
+      },
+      {
+        "question": "Why does MongoDB support schema-free documents?",
+        "answer": "To allow flexibility, fast iteration, and easier horizontal scaling."
+      },
+      {
+        "question": "What is eventual consistency?",
+        "answer": "A model where replicas may return stale data temporarily but will converge over time."
+      },
+      {
+        "question": "What is a MongoDB replica set?",
+        "answer": "A group of nodes where one is the primary and the others are secondaries that replicate data for failover."
+      },
+      {
+        "question": "What is a shard key in MongoDB?",
+        "answer": "A field used to distribute documents across shards to balance load and data volume."
+      },
+      {
+        "question": "What is Redis primarily used for?",
+        "answer": "High-speed in-memory storage for caching, sessions, leaderboards, pub/sub, and atomic counters."
+      },
+      {
+        "question": "What Redis data type is best for leaderboards?",
+        "answer": "Sorted Sets (ZSETs), because they store items ordered by score."
+      },
+      {
+        "question": "What is the purpose of Redis WATCH?",
+        "answer": "It monitors keys for changes so MULTI/EXEC transactions can prevent race conditions."
+      },
+      {
+        "question": "Why is Redis considered CA in CAP?",
+        "answer": "Single-master setups provide strong consistency and high availability unless partitioned."
+      },
+      {
+        "question": "Why are sessions needed in web applications?",
+        "answer": "HTTP is stateless, so sessions allow the server to remember which user is logged in."
+      },
+      {
+        "question": "Why must session IDs be random and unpredictable?",
+        "answer": "To prevent session fixation or hijacking attacks."
+      },
+      {
+        "question": "Why must passwords be hashed with bcrypt?",
+        "answer": "bcrypt is slow and salted, preventing brute-force and rainbow table attacks."
+      },
+      {
+        "question": "What is authentication vs authorization?",
+        "answer": "Authentication verifies identity; authorization determines what the user is allowed to do."
+      },
+      {
+        "question": "Why does the bookstore project need separate user and manager roles?",
+        "answer": "Managers must access restricted functions such as editing inventory or updating order status."
+      },
+      {
+        "question": "Why is the bookstore project a 3-tier architecture?",
+        "answer": "It has a presentation layer (UI), application layer (API server), and database layer (MySQL)."
+      },
+      {
+        "question": "Why is the OrderItems table required in the bookstore project?",
+        "answer": "Because each order can contain multiple books, requiring a many-to-many representation."
+      },
+      {
+        "question": "Describe the flow of placing an order in the bookstore system.",
+        "answer": "User submits checkout → Server creates an Order → Inserts OrderItems → Updates inventory → Returns confirmation."
+      },
+      {
+        "question": "What consistency issue can occur without transactions during checkout?",
+        "answer": "Inventory may decrease incorrectly if multiple users buy the same book simultaneously."
+      },
+      {
+        "question": "What is client/server architecture?",
+        "answer": "Clients send requests to a centralized server that processes them and interacts with the database."
+      },
+      {
+        "question": "Why do DBMSs use a client/server model?",
+        "answer": "To support concurrency, centralized access control, and shared data management."
+      },
+      {
+        "question": "What is the role of PreparedStatement in JDBC?",
+        "answer": "It prevents SQL injection and caches execution plans for better performance."
+      },
+      {
+        "question": "Why do NoSQL systems scale horizontally more easily?",
+        "answer": "Documents or key-value pairs can be distributed across shards with minimal coordination."
+      },
+      {
+        "question": "What is an example of a stale read?",
+        "answer": "A user sees their order status as 'pending' even after the manager updated it to 'shipped' because replication lag occurred."
+      },
+      {
+        "question": "Why does the bookstore project require RESTful APIs?",
+        "answer": "To allow clients (web or desktop app) to communicate with the backend using stateless, uniform endpoints."
+      }
+    ]
+  }
+  

@@ -1,0 +1,63 @@
+[
+    {
+        "front": "What does JSON stand for?",
+        "back": "JavaScript Object Notation"
+    },
+    {
+        "front": "What is JSON primarily used for?",
+        "back": "Lightweight, text-based format for data interchange between a server and client (like web APIs)"
+    },
+    {
+        "front": "What is the fundamental concept behind JSON?",
+        "back": "Key-value pairs, where a key is always a string and a value can be various data types"
+    },
+    {
+        "front": "What are the 6 data types allowed as JSON values?",
+        "back": "String (in double quotes), Number, Boolean (true/false), Null, Object (nested JSON), Array"
+    },
+    {
+        "front": "What are the two main structures in JSON?",
+        "back": "Objects (key-value pairs in curly braces {}) and Arrays (ordered lists in square brackets [])"
+    },
+    {
+        "front": "What is a common mistake when writing JSON?",
+        "back": "Forgetting double quotes around keys, or using single quotes instead of double quotes (JSON requires double quotes)"
+    },
+    {
+        "front": "What are JSON objects wrapped in?",
+        "back": "Curly braces {} containing unordered key-value pairs"
+    },
+    {
+        "front": "What are JSON arrays wrapped in?",
+        "back": "Square brackets [] containing an ordered list of values"
+    },
+    {
+        "front": "How does JSON differ from XML in verbosity?",
+        "back": "JSON is less verbose (no closing tags), making files smaller and faster to transmit"
+    },
+    {
+        "front": "Why is JSON easier to parse than XML?",
+        "back": "JSON maps directly to native data structures (objects/dictionaries and arrays) in most programming languages"
+    },
+    {
+        "front": "Does JSON have built-in data types?",
+        "back": "Yes - JSON has native understanding of strings, numbers, booleans, and arrays. XML treats everything as strings unless a schema is used"
+    },
+    {
+        "front": "What is AJAX (more accurately AJAJ)?",
+        "back": "Asynchronous JavaScript and JSON - the process of fetching JSON data from a server and updating a page without a full page reload"
+    },
+    {
+        "front": "Are keys in JSON case-sensitive?",
+        "back": "Yes, 'userId' and 'userid' are different keys"
+    },
+    {
+        "front": "Can JSON values be null?",
+        "back": "Yes, null (lowercase, no quotes) is a valid JSON value representing 'no value'"
+    },
+    {
+        "front": "Can you nest objects and arrays in JSON?",
+        "back": "Yes, JSON's power comes from nesting - objects can contain arrays and other objects as values"
+    }
+]
+

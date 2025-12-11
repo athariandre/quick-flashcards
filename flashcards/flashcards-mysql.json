@@ -1,0 +1,63 @@
+[
+    {
+        "front": "What command installs the MySQL connector for Python?",
+        "back": "pip install mysql-connector-python"
+    },
+    {
+        "front": "What are the required fields in the db_config dictionary?",
+        "back": "user, password, host (e.g., 'localhost'), and database"
+    },
+    {
+        "front": "What method establishes a connection to MySQL?",
+        "back": "mysql.connector.connect(**db_config)"
+    },
+    {
+        "front": "What is a cursor object used for?",
+        "back": "A cursor allows you to execute SQL queries on the database"
+    },
+    {
+        "front": "What are parameterized queries and why use them?",
+        "back": "Queries with %s placeholders (e.g., VALUES (%s, %s)) that are safely replaced with values; prevents SQL injection attacks"
+    },
+    {
+        "front": "When must you call connection.commit()?",
+        "back": "After INSERT, UPDATE, or DELETE operations to save changes; not needed for SELECT"
+    },
+    {
+        "front": "What's the difference between cursor.fetchone() and cursor.fetchall()?",
+        "back": "fetchone() returns the next row or None; fetchall() returns a list of all rows"
+    },
+    {
+        "front": "What does the try...except...finally block ensure?",
+        "back": "The connection is properly closed even if an error occurs"
+    },
+    {
+        "front": "What are the 4 CRUD operations?",
+        "back": "Create (INSERT), Read (SELECT), Update (UPDATE), Delete (DELETE)"
+    },
+    {
+        "front": "How do you handle dates in Python with MySQL?",
+        "back": "Use the datetime module in Python; MySQL has DATE, DATETIME, and TIMESTAMP types"
+    },
+    {
+        "front": "What is a context manager and why use it for database connections?",
+        "back": "A class with __enter__ and __exit__ methods that ensures connections are automatically closed and transactions are committed or rolled back"
+    },
+    {
+        "front": "What are the best practices for MySQL in Python? (Name 3)",
+        "back": "1) Use parameterized queries, 2) Handle exceptions properly, 3) Always close connections, 4) Use connection pools for production"
+    },
+    {
+        "front": "What does connection.rollback() do?",
+        "back": "Undoes any changes made during the current transaction if an error occurs"
+    },
+    {
+        "front": "What is the correct format for a parameterized query tuple with one value?",
+        "back": "(value,) - note the comma, making it a tuple even with one element"
+    },
+    {
+        "front": "What SQL data types map to Python types?",
+        "back": "VARCHAR/TEXT → str, INT → int, DECIMAL/FLOAT → float, DATE/DATETIME → datetime"
+    }
+]
+

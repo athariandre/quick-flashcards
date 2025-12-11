@@ -1,0 +1,71 @@
+[
+    {
+        "front": "What is database normalization?",
+        "back": "A systematic technique for decomposing tables to eliminate data redundancy and undesirable anomalies (update, insertion, deletion)"
+    },
+    {
+        "front": "What is a functional dependency (FD)?",
+        "back": "A constraint where X -> Y means if two rows have the same value for X, they must have the same value for Y. X determines Y"
+    },
+    {
+        "front": "In X -> Y, what is X called and what is Y called?",
+        "back": "X is the determinant, Y is the dependent"
+    },
+    {
+        "front": "What is a superkey?",
+        "back": "A set of attributes that functionally determines all other attributes in the table"
+    },
+    {
+        "front": "What is a candidate key?",
+        "back": "A minimal superkey - no attribute can be removed without losing uniqueness"
+    },
+    {
+        "front": "What is the difference between prime and non-prime attributes?",
+        "back": "Prime attributes are part of any candidate key; non-prime attributes are not part of any candidate key"
+    },
+    {
+        "front": "What are the rules for First Normal Form (1NF)?",
+        "back": "1) All attribute values must be atomic (indivisible), 2) No repeating groups"
+    },
+    {
+        "front": "What are the rules for Second Normal Form (2NF)?",
+        "back": "Must be in 1NF AND no non-prime attribute can be partially dependent on any candidate key (applies to composite keys)"
+    },
+    {
+        "front": "What is a partial dependency?",
+        "back": "When a non-key attribute depends on only part of a composite primary key, not the entire key"
+    },
+    {
+        "front": "What are the rules for Third Normal Form (3NF)?",
+        "back": "Must be in 2NF AND no non-prime attribute can be transitively dependent on the primary key"
+    },
+    {
+        "front": "What is a transitive dependency?",
+        "back": "When a non-key attribute depends on another non-key attribute (A -> B -> C chain)"
+    },
+    {
+        "front": "What are the three types of anomalies in poorly designed databases?",
+        "back": "Update anomaly (must update multiple rows), Insertion anomaly (can't insert without unrelated data), Deletion anomaly (lose unrelated data)"
+    },
+    {
+        "front": "What problem does data redundancy cause?",
+        "back": "Wastes space and creates update anomalies where the same information must be updated in multiple places"
+    },
+    {
+        "front": "Give an example of violating 1NF",
+        "back": "A PhoneNumbers column containing '555-1234, 555-5678' - not atomic, contains multiple values"
+    },
+    {
+        "front": "How do you fix a 2NF violation?",
+        "back": "Decompose the table to remove partial dependencies by creating separate tables for attributes that depend on part of the composite key"
+    },
+    {
+        "front": "How do you fix a 3NF violation?",
+        "back": "Create a separate table for the transitively dependent attributes so they depend directly on their own primary key"
+    },
+    {
+        "front": "Is normalization up to 3NF sufficient for most databases?",
+        "back": "Yes, 3NF is sufficient for the vast majority of application databases"
+    }
+]
+

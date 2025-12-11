@@ -1,0 +1,67 @@
+[
+    {
+        "front": "What does XML stand for?",
+        "back": "eXtensible Markup Language"
+    },
+    {
+        "front": "What is the key difference between XML and HTML?",
+        "back": "XML describes/defines data structure, HTML displays data. XML lets you define your own tags, HTML has predefined tags"
+    },
+    {
+        "front": "What is the XML prologue and what does it declare?",
+        "back": "<?xml version='1.0' encoding='UTF-8'?> - declares XML version and character encoding, should be first line"
+    },
+    {
+        "front": "What are the 6 rules for a well-formed XML document?",
+        "back": "1) Prologue (optional but recommended), 2) Single root element, 3) All tags must close, 4) Case-sensitive, 5) Proper nesting, 6) Attributes must be quoted"
+    },
+    {
+        "front": "What is the root element in XML?",
+        "back": "The single parent element that contains all other elements in the document"
+    },
+    {
+        "front": "Are XML tags case-sensitive?",
+        "back": "Yes, <Message> and <message> are different tags"
+    },
+    {
+        "front": "How are attributes written in XML?",
+        "back": "Inside the opening tag as key-value pairs with values in quotes: <book category='FICTION'>"
+    },
+    {
+        "front": "What's the difference in verbosity between XML and JSON?",
+        "back": "XML is more verbose due to closing tags, making files larger and slower to transmit"
+    },
+    {
+        "front": "How does XML handle data types compared to JSON?",
+        "back": "XML treats all data as strings unless a schema (XSD) defines types; JSON has built-in data types"
+    },
+    {
+        "front": "What is a self-closing tag in XML?",
+        "back": "A tag with no content that can close itself: <image/>"
+    },
+    {
+        "front": "Where is XML still commonly used? (Name 3 areas)",
+        "back": "1) Configuration files (Maven pom.xml, Spring), 2) Document formats (DOCX, ODT), 3) Vector graphics (SVG), 4) Enterprise web services (SOAP)"
+    },
+    {
+        "front": "What is XSD?",
+        "back": "XML Schema Definition - a schema language that defines strict rules for what constitutes a valid XML document"
+    },
+    {
+        "front": "What is SVG?",
+        "back": "Scalable Vector Graphics - an XML-based format for describing two-dimensional graphics"
+    },
+    {
+        "front": "What is SOAP?",
+        "back": "Simple Object Access Protocol - an enterprise web service protocol that sends messages formatted in XML"
+    },
+    {
+        "front": "What advantage does XML have over JSON for data validation?",
+        "back": "XML has powerful schema languages (DTD, XSD) for defining strict validation rules, critical for data integrity in enterprise systems"
+    },
+    {
+        "front": "Why has JSON largely replaced XML for web APIs?",
+        "back": "JSON is less verbose, easier to parse (maps to native data structures), and has built-in data types"
+    }
+]
+

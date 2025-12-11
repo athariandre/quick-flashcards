@@ -1,0 +1,43 @@
+[
+    {
+        "front": "What library is used to connect Python Flask applications to MySQL?",
+        "back": "mysql-connector-python (the official Oracle driver)"
+    },
+    {
+        "front": "What does cursor(dictionary=True) do?",
+        "back": "Returns database rows as Python dictionaries instead of tuples, making it easy to convert to JSON"
+    },
+    {
+        "front": "When do you need to call connection.commit()?",
+        "back": "After executing INSERT, UPDATE, or DELETE operations to save the changes to the database"
+    },
+    {
+        "front": "What is cursor.lastrowid used for?",
+        "back": "Returns the ID of the last row inserted, useful for returning the newly created resource's ID"
+    },
+    {
+        "front": "Why should you use parameterized queries like cursor.execute(query, (param1, param2))?",
+        "back": "To prevent SQL injection attacks by safely handling user input"
+    },
+    {
+        "front": "What's the difference between cursor.fetchone() and cursor.fetchall()?",
+        "back": "fetchone() returns a single row (or None), fetchall() returns a list of all matching rows"
+    },
+    {
+        "front": "What should you always do after finishing database operations?",
+        "back": "Close the cursor and connection using cursor.close() and conn.close()"
+    },
+    {
+        "front": "What is connection pooling and why is it important for production?",
+        "back": "Reusing database connections instead of opening a new one for every request; improves efficiency and performance"
+    },
+    {
+        "front": "Where should database credentials be stored in production?",
+        "back": "In environment variables or configuration files, NOT hardcoded in the source code"
+    },
+    {
+        "front": "What SQL command creates the tasks table with an auto-incrementing primary key?",
+        "back": "CREATE TABLE tasks (id INT AUTO_INCREMENT PRIMARY KEY, title VARCHAR(255) NOT NULL, description TEXT, done BOOLEAN DEFAULT FALSE)"
+    }
+]
+

@@ -1,0 +1,75 @@
+[
+    {
+        "front": "What is an ORM?",
+        "back": "Object-Relational Mapper - a library that automates the transfer of data between a relational database and object-oriented programming language"
+    },
+    {
+        "front": "What are 4 benefits of using an ORM like SQLAlchemy?",
+        "back": "1) Abstraction (think in objects not SQL), 2) Security (prevents SQL injection), 3) Portability (easier to switch databases), 4) Productivity (less boilerplate)"
+    },
+    {
+        "front": "What is the SQLAlchemy Engine?",
+        "back": "A global object that manages connections to the database; the starting point for any SQLAlchemy application"
+    },
+    {
+        "front": "What is a Session in SQLAlchemy?",
+        "back": "Your primary interface for persisting objects to the database; a temporary 'workspace' for loaded or associated objects"
+    },
+    {
+        "front": "What command creates a SQLAlchemy engine?",
+        "back": "create_engine(db_url) where db_url is like 'mysql+mysqlconnector://user:pass@host/database'"
+    },
+    {
+        "front": "What does declarative_base() do?",
+        "back": "Creates a base class that all ORM models will inherit from"
+    },
+    {
+        "front": "How do you define a model class in SQLAlchemy?",
+        "back": "Create a class that inherits from Base, set __tablename__, and define columns with Column(datatype, constraints)"
+    },
+    {
+        "front": "What does Base.metadata.create_all(engine) do?",
+        "back": "Creates all tables defined in the models if they don't exist (like CREATE TABLE IF NOT EXISTS)"
+    },
+    {
+        "front": "How do you insert a new record with SQLAlchemy ORM?",
+        "back": "Create an instance of the model class, use session.add(instance), then session.commit()"
+    },
+    {
+        "front": "How do you query all records with SQLAlchemy?",
+        "back": "session.query(ModelClass).all()"
+    },
+    {
+        "front": "How do you query a specific record by attribute?",
+        "back": "session.query(ModelClass).filter_by(attribute=value).first()"
+    },
+    {
+        "front": "How do you update a record in SQLAlchemy?",
+        "back": "Query the object, modify its attributes directly, then call session.commit()"
+    },
+    {
+        "front": "How do you delete a record in SQLAlchemy?",
+        "back": "Query the object, call session.delete(object), then session.commit()"
+    },
+    {
+        "front": "Why use a context manager (with statement) for sessions?",
+        "back": "Ensures sessions are always closed even if errors occur, and automatically rolls back on errors before commit"
+    },
+    {
+        "front": "What does echo=True do in create_engine()?",
+        "back": "Logs all generated SQL statements to console, useful for debugging"
+    },
+    {
+        "front": "What is the difference between session.add() and session.add_all()?",
+        "back": "add() adds one object, add_all() accepts a list and adds multiple objects at once"
+    },
+    {
+        "front": "When do changes get saved to the database?",
+        "back": "When you call session.commit() - this flushes changes and makes them permanent"
+    },
+    {
+        "front": "What packages do you need to install for SQLAlchemy with MySQL?",
+        "back": "pip install SQLAlchemy mysql-connector-python"
+    }
+]
+
